@@ -1,0 +1,13 @@
+{
+  "name": "chainpulse-vault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A solo project that simulates a wallet pulse tracker.",
+  "main": "src/cli.js",
+  "scripts": {
+    "pulse": "node src/cli.js",
+    "test": "node tests/test-runner.js"
+  },
+  "author": "Personal",
+  "license": "MIT"
+}
