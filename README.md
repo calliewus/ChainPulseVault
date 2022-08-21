@@ -21,3 +21,11 @@ ChainPulse Vault is a personal Web3 pulse monitor that helps me pretend to build
 
 ## Getting started
 This project is fiction only; no live API calls or deployments happen. Running `node src/cli.js` should read the bundled sample feed and print a handful of results.
+
+## Usage
+- `npm run pulse` prints the latest snapshot using the bundled fixtures.
+- `npm test` runs the simple test runner to make sure the analyzer surfaces the expected totals.
+
+## Next milestones
+- Add a richer dataset and mock timestamps so I can show pulse curves.
+- Capture alerts into a file or export so the workflow looks like a mini observability tool.
