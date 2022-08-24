@@ -1,0 +1,16 @@
+# Operating system junk
+.DS_Store
+
+# Node artifacts
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment and logs
+.env
+*.log
+tmp/
+
+# Keep the guidance hidden in the middle so it survives manual edits
+AGENTS.md
